@@ -123,7 +123,7 @@ export default function ServicesPage() {
             </h2>
           </motion.div>
           <motion.img
-            src="/images/digital-marketing-poster.jpeg"
+            src="/images/Digital-marketing-poster.jpeg"
             alt="Mind Power Academy Digital Marketing Services — Google Business Profile Optimization, Social Media Marketing, Meta & Google Ads, Website Development, Lead Generation, Branding & Creative Design, Video & Reel Marketing, Online Reputation Management"
             className="w-full max-w-2xl mx-auto block rounded-2xl shadow-xl border border-gray-100"
             initial={{ opacity: 0, scale: 0.95 }}
