@@ -63,9 +63,6 @@ export default function Hero() {
           transition={{ duration: 0.7, ease: 'easeOut' }}
           className="max-w-3xl"
         >
-          <span className="inline-block py-1 px-3 sm:px-4 rounded-full bg-blue-500/25 border border-blue-400/50 text-blue-200 font-semibold text-[11px] sm:text-xs tracking-wide sm:tracking-wider uppercase mb-4 max-w-full">
-            Personality Development &amp; Handwriting Improvement
-          </span>
           <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold leading-tight mb-5">
             <span className="block text-white mb-2">Unlock Your True Potential with</span>
             <span className="block text-blue-400 drop-shadow-md">Mind Power Academy</span>
